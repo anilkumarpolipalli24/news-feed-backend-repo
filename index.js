@@ -214,6 +214,10 @@ app.get('/api/image', async (req, res) => {
   }
 })
 
+app.get("/", (req, res) => {
+  res.send("✅ News Feed Backend is running successfully!");
+});
+
 app.listen(PORT, () => {
   console.log(`Backend proxy listening on http://localhost:${PORT}`)
 })
