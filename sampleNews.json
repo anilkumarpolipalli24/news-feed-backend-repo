@@ -1,0 +1,14 @@
+{
+  "articles": [
+    {
+      "source": { "id": null, "name": "BackendExample" },
+      "author": "Backend Bot",
+      "title": "Backend sample: Startup raises funding",
+      "description": "This is sample data served by the backend when no API key is present.",
+      "url": "https://example.com/backend-article",
+      "urlToImage": "https://images.unsplash.com/photo-1526378722201-0fab1e3b7b3a",
+      "publishedAt": "2025-10-20T12:34:56Z",
+      "content": "Sample content"
+    }
+  ]
+}
